@@ -16,7 +16,7 @@ I am a software tester delivering projects for the banking industry. I specializ
 
  Code | Technologies
  ---- | ------------
-[<img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/github_g.png">](https://github.com/mjaroszewski1979/bitcoin_agent_app) | <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/deep_eval_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/confident_ai_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/pytest_logo.jpg" &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/supabase_logo.jpg" &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/tavily_logo.jpg">
+[<img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/github_g.png">](https://github.com/mjaroszewski1979/bitcoin_agent_app) | <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/deep_eval_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/confident_ai_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/pytest_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/supabase_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/tavily_logo.jpg">
 
 &nbsp;
 
