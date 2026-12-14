@@ -12,7 +12,7 @@ I am a software tester delivering projects for the banking industry. I specializ
 
 ## Most Recent Projects
 
-![caption](https://github.com/mjaroszewski1979/bitcoin_agent_app/blob/main/docs/images/btc_agent_img_jpg.jpg)
+![caption](https://github.com/mjaroszewski1979/bitcoin_agent_app/blob/main/docs/images/btc_agent_img_vertical.jpg)
 
  Code | Technologies
  ---- | ------------
