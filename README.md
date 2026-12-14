@@ -12,6 +12,14 @@ I am a software tester delivering projects for the banking industry. I specializ
 
 ## Most Recent Projects
 
+![caption](https://github.com/mjaroszewski1979/bitcoin_agent_app/blob/main/docs/images/btc_agent_img_jpg.jpg)
+
+ Code | Technologies
+ ---- | ------------
+[<img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/github_g.png">](https://github.com/mjaroszewski1979/bitcoin_agent_app) | <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/ai_studio_logo.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/gemini.jpg"> &nbsp; <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/google_sheets.jpg">
+
+&nbsp;
+
 &nbsp;
 
  ![caption](https://github.com/mjaroszewski1979/chatbot-security-testing/blob/main/llm-jail-mockup.jpg)
