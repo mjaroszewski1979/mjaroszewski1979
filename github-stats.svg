@@ -76,7 +76,7 @@
       <line x1="12" y1="0" x2="12" y2="4" />
       <line x1="0" y1="7" x2="16" y2="7" stroke-width="1.2" />
     </g>
-    <text x="18" y="55" class="stat-number">193</text>
+    <text x="18" y="55" class="stat-number">194</text>
     <text x="18" y="85" class="stat-label">contributions in</text>
     <text x="18" y="101" class="stat-label">the last year</text>
   </g>
@@ -112,7 +112,7 @@
       <line x1="8" y1="14" x2="8" y2="3" />
       <line x1="13" y1="14" x2="13" y2="6" />
     </g>
-    <text x="18" y="55" class="stat-number">3 134</text>
+    <text x="18" y="55" class="stat-number">3 135</text>
     <text x="18" y="85" class="stat-label">contributions</text>
     <text x="18" y="101" class="stat-sub">since 2020</text>
   </g>
