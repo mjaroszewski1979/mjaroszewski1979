@@ -3,10 +3,8 @@
 
 
 <p align="center">
-  <a href="https://mj-portfolio-27.netlify.app/"><img src="./main_banner.jpg" alt="Banner image"></a>
+  <a href="https://mj-portfolio-27.netlify.app/"><img src="./banner_shadow.jpg" alt="Banner image"></a>
 </p>
-
-&nbsp;
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mjaroszewski1979"><img src="./linkedin_pill.jpg" alt="LinkedIn" height="38"></a>
