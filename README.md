@@ -3,7 +3,7 @@
 
 
 <p align="center">
-  <a href="https://mj-portfolio-27.netlify.app/"><img src="./banner_shadow.jpg" alt="Banner image"></a>
+  <a href="https://mj-portfolio-27.netlify.app/"><img src="./banner_light.jpg" alt="Banner image"></a>
 </p>
 
 <p align="center">
