@@ -2,20 +2,22 @@
 
 
 
-![I am GitHub Readme Generator's creator](https://github.com/mjaroszewski1979/mjaroszewski1979/blob/main/main_banner.jpg)
+<p align="center">
+  <img src="./main_banner.jpg" alt="Maciej Jaroszewski Banner" width="100%">
+</p>
 
 <div align="center">
+  <a href="https://www.linkedin.com/in/mjaroszewski1979">
+    <img src="./linkedin_pill.jpg" alt="LinkedIn" height="38">
+  </a>
   <a href="https://twoja-strona-portfolio.netlify.app">
-    <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/linkedin_pill.jpg" alt="Portfolio" height="38">
+    <img src="./website_pill.jpg" alt="Website" height="38">
   </a>
-    <a href="https://twoja-strona-portfolio.netlify.app">
-    <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/website_pill.jpg" alt="Portfolio" height="38">
+  <a href="https://twoja-strona-portfolio.netlify.app">
+    <img src="./cv_pill.jpg" alt="CV" height="38">
   </a>
-    <a href="https://twoja-strona-portfolio.netlify.app">
-    <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/cv_pill.jpg" alt="Portfolio" height="38">
-  </a>
-    <a href="https://twoja-strona-portfolio.netlify.app">
-    <img src="https://github.com/mjaroszewski1979/mjaroszewski1979/blob/email_pill.jpg" alt="Portfolio" height="38">
+  <a href="mailto:mjaropraca@gmail.com">
+    <img src="./email_pill.jpg" alt="Email" height="38">
   </a>
 </div>
 
