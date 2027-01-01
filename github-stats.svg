@@ -66,7 +66,7 @@
     <g transform="translate(560, -18)">
       <rect width="242" height="26" rx="13" fill="#ECFDF3" stroke="#A9F0C6" stroke-width="1" />
       <circle cx="14" cy="13" r="3.5" fill="#2ECC71" />
-      <text x="26" y="17" style="font-size: 10.5px; font-weight: 600; fill: #12784A;">redrawn nightly · {{UPDATE_DATE}}</text>
+      <text x="26" y="17" style="font-size: 10.5px; font-weight: 600; fill: #12784A;">redrawn nightly · 01 Jan 2027</text>
     </g>
   </g>
 
@@ -82,7 +82,7 @@
       <line x1="12" y1="0" x2="12" y2="4" />
       <line x1="0" y1="7" x2="16" y2="7" stroke-width="1.2" />
     </g>
-    <text x="18" y="55" class="stat-number">{{CONTRIBUTIONS_YEAR}}</text>
+    <text x="18" y="55" class="stat-number">189</text>
     <text x="18" y="85" class="stat-label">contributions in</text>
     <text x="18" y="101" class="stat-label">the last year</text>
   </g>
@@ -94,9 +94,9 @@
     <g transform="translate(152, 16)" fill="none" stroke="#2ECC71" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
       <path d="M7 0C7 3 2 4.5 2 8a6 6 0 0 0 12 0c0-4.5-4-6-4-8-1 2-2 3-3 3s-1-1 0-3z" />
     </g>
-    <text x="18" y="55" class="stat-number">{{CURRENT_STREAK}}</text>
+    <text x="18" y="55" class="stat-number">1 days</text>
     <text x="18" y="85" class="stat-label">current streak</text>
-    <text x="18" y="101" class="stat-sub">{{CURRENT_STREAK_SUB}}</text>
+    <text x="18" y="101" class="stat-sub">since 01 Jan</text>
   </g>
 
   <!-- Kafelek 3: Longest streak ever -->
@@ -107,7 +107,7 @@
       <path d="M3 2h10v5a5 5 0 0 1-10 0V2z" />
       <path d="M1 4h2M13 4h2M8 11v4M5 15h6" />
     </g>
-    <text x="18" y="55" class="stat-number">{{LONGEST_STREAK}}</text>
+    <text x="18" y="55" class="stat-number">6 days</text>
     <text x="18" y="85" class="stat-label">longest streak</text>
     <text x="18" y="101" class="stat-sub">ever achieved</text>
   </g>
@@ -121,9 +121,9 @@
       <line x1="8" y1="14" x2="8" y2="3" />
       <line x1="13" y1="14" x2="13" y2="6" />
     </g>
-    <text x="18" y="55" class="stat-number">{{CONTRIBUTIONS_ALL_TIME}}</text>
+    <text x="18" y="55" class="stat-number">3 130</text>
     <text x="18" y="85" class="stat-label">contributions</text>
-    <text x="18" y="101" class="stat-sub">since {{SINCE_YEAR}}</text>
+    <text x="18" y="101" class="stat-sub">since 2020</text>
   </g>
 
   <!-- ================= RZĄD 2: DOLNE PANELE (REPOZYTORIA I JĘZYKI) ================= -->
@@ -135,7 +135,7 @@
     <g transform="translate(22, 36)" fill="none" stroke="#21325E" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
       <path d="M2 5a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5z" />
     </g>
-    <text x="56" y="55" class="bottom-number">{{PUBLIC_REPOS}}</text>
+    <text x="56" y="55" class="bottom-number">83</text>
     <text x="100" y="54" class="bottom-label">public repositories</text>
   </g>
 
@@ -148,6 +148,6 @@
       <polyline points="13 4 18 9 13 14" />
     </g>
     <text x="54" y="42" class="bottom-label">Top Languages:</text>
-    <text x="54" y="68" class="lang-text">{{TOP_LANGUAGES}}</text>
+    <text x="54" y="68" class="lang-text">Python · HTML · CSS · SCSS</text>
   </g>
 </svg>
