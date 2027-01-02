@@ -61,7 +61,7 @@
     <g transform="translate(560, -18)">
       <rect width="242" height="26" rx="13" fill="#ECFDF3" stroke="#A9F0C6" stroke-width="1" />
       <circle cx="14" cy="13" r="3.5" fill="#2ECC71" />
-      <text x="26" y="17" style="font-size: 10.5px; font-weight: 600; fill: #12784A;">redrawn nightly · 01 Jan 2027</text>
+      <text x="26" y="17" style="font-size: 10.5px; font-weight: 600; fill: #12784A;">redrawn nightly · 02 Jan 2027</text>
     </g>
   </g>
 
@@ -76,7 +76,7 @@
       <line x1="12" y1="0" x2="12" y2="4" />
       <line x1="0" y1="7" x2="16" y2="7" stroke-width="1.2" />
     </g>
-    <text x="18" y="55" class="stat-number">195</text>
+    <text x="18" y="55" class="stat-number">196</text>
     <text x="18" y="85" class="stat-label">contributions in</text>
     <text x="18" y="101" class="stat-label">the last year</text>
   </g>
@@ -112,7 +112,7 @@
       <line x1="8" y1="14" x2="8" y2="3" />
       <line x1="13" y1="14" x2="13" y2="6" />
     </g>
-    <text x="18" y="55" class="stat-number">3 136</text>
+    <text x="18" y="55" class="stat-number">3 137</text>
     <text x="18" y="85" class="stat-label">contributions</text>
     <text x="18" y="101" class="stat-sub">since 2020</text>
   </g>
